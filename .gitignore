@@ -1,0 +1,14 @@
+# Cargo
+target/
+
+# rustc default output (e.g. rustc main.rs → ./main)
+Rust_tutorial/HelloWorld/main
+
+# rustfmt
+**/*.rs.bk
+
+# Windows (MSVC)
+*.pdb
+
+# macOS
+.DS_Store
